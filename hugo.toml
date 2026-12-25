@@ -3,7 +3,7 @@ languageCode = "zh-cn"
 title = "我开始记录，因为生活并不保证下文"
 
 [params]
-  description = ""
+  description = "记录日常生活中的所见与所思。"
 
 [[menu.main]]
   name = "首页"
